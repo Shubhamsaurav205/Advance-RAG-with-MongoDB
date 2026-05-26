@@ -1,0 +1,9 @@
+pymongo
+openai
+langchain
+langchain_community
+pypdf
+langchain-openai
+groq
+langchain-huggingface
+sentence-transformers
